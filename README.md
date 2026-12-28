@@ -6,6 +6,11 @@
 
 How does a ray find its next facet? What happens when a camera turns past 360°? These four small JavaScript examples isolate decisions from **The Entity**, an interactive light sculpture by Derek Z.
 
+## Try it in the room
+
+1. [Open the bedroom](https://dz-entity-room.pages.dev/#room). Choose **Camera → Macro**, then **Spin** while the camera is moving. The zoom finishes before the sculpture turns.
+2. Choose **View from bed** and open **Lighting**. Lower the halo, then switch between **Daylight**, **Midnight** and **Blackout**. Watch how the room changes while the two dimmer values stay fixed.
+
 ## Run in a terminal
 
 Use Node.js 20 or newer. The examples have no dependencies and make no network requests. GitHub Actions runs both commands on Node.js 22 for every push and pull request.
