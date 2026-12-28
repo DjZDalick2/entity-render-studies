@@ -1,12 +1,14 @@
 # The Entity · Rendering studies
 
+[![Rendering tests](https://github.com/DjZDalick2/entity-render-studies/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/DjZDalick2/entity-render-studies/actions/workflows/tests.yml)
+
 [Explore the sculpture](https://dz-entity-room.pages.dev/) · [Inspect the assembly](https://dz-entity-room.pages.dev/behind-the-design#assembly) · [Read the case study](https://dz-entity-room.pages.dev/behind-the-design#engineering)
 
 How does a ray find its next facet? What happens when a camera turns past 360°? These four small JavaScript examples isolate decisions from **The Entity**, an interactive light sculpture by Derek Z.
 
 ## Run in a terminal
 
-Use Node.js 20 or newer. The examples have no dependencies and make no network requests.
+Use Node.js 20 or newer. The examples have no dependencies and make no network requests. GitHub Actions runs both commands on Node.js 22 for every push and pull request.
 
 ```sh
 node demo.mjs
